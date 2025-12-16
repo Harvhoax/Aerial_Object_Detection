@@ -1,0 +1,10 @@
+tensorflow
+matplotlib
+scipy
+streamlit
+ultralytics
+scikit-learn
+seaborn
+tqdm
+pillow
+numpy

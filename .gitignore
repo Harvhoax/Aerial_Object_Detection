@@ -1,0 +1,25 @@
+# Python & Virtual Env
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Datasets (Large files)
+data/
+classification_dataset/
+*.zip
+*.tar.gz
+
+# Models & Results (Large files)
+models/
+results/
+*.keras
+*.pt
+*.h5
+runs/
+
+# IDEs
+.vscode/
+.idea/
+*.ipynb_checkpoints/
